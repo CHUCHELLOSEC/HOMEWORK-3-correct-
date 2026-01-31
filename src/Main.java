@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        // Задача 1 - исправлено: вывод на русском языке в точном формате
+        // Задача 1 - исправлено: вывод на русском языке в точном формате "скорректировано"
         System.out.println("Задача 1:");
         int intVar = 40000;
         byte byteVar = 22;
@@ -16,7 +16,7 @@ public class Main {
         System.out.println("Значение переменной floatVar с типом float равно " + floatVar);
         System.out.println("Значение переменной doubleVar с типом double равно " + doubleVar);
 
-        // Задача 2 - исправлено: корректные типы с суффиксами
+        // Задача 2 - исправлено: корректные типы с суффиксами "скорректировано"
         System.out.println("\nЗадача 2:");
         double value1 = 27.12;
         long value2 = 987678965549L;  // Добавлен суффикс L
@@ -26,7 +26,7 @@ public class Main {
         int value6 = 27897;
         byte value7 = 67;
 
-        // Проверочный вывод для задачи 2 (не обязательный, но для наглядности)
+        // Проверочный вывод для задачи 2 (не обязательный, но для наглядности) "скорректировано"
         System.out.println("Все переменные инициализированы с корректными типами:");
         System.out.println("double value1 = " + value1);
         System.out.println("long value2 = " + value2);
@@ -36,7 +36,7 @@ public class Main {
         System.out.println("int value6 = " + value6);
         System.out.println("byte value7 = " + value7);
 
-        // Задача 3 - исправлено: точный формат вывода как в задании
+        // Задача 3 - исправлено: точный формат вывода как в задании "скорректировано"
         System.out.println("\nЗадача 3:");
         int studentsLudmila = 23;
         int studentsAnna = 27;
@@ -48,7 +48,7 @@ public class Main {
 
         System.out.println("На каждого ученика рассчитано " + paperPerStudent + " листов бумаги");
 
-        // Задача 4
+        // Задача 4 "скорректировано"
         System.out.println("\nЗадача 4:");
         int bottlesPer2Min = 16;
         int bottlesPerMinute = bottlesPer2Min / 2;
@@ -69,7 +69,7 @@ public class Main {
         int bottlesMonth = bottlesPerMinute * minutesMonth;
         System.out.println("За 1 месяц машина произвела " + bottlesMonth + " штук бутылок");
 
-        // Задача 5
+        // Задача 5 "скорректировано"
         System.out.println("\nЗадача 5:");
         int totalCans = 120;
         int whitePerClass = 2;
@@ -83,7 +83,7 @@ public class Main {
                 whiteCans + " банок белой краски и " +
                 brownCans + " банок коричневой краски");
 
-        // Задача 6
+        // Задача 6 "скорректировано"
         System.out.println("\nЗадача 6:");
         int bananasCount = 5;
         int bananaWeight = 80;
@@ -106,7 +106,7 @@ public class Main {
 
         System.out.println("Вес спортзавтрака: " + totalGrams + " грамм или " + totalKg + " кг");
 
-        // Задача 7
+        // Задача 7 "скорректировано"
         System.out.println("\nЗадача 7:");
         int weightToLose = 7000; // 7 кг в граммах
         int minLossPerDay = 250;
@@ -120,7 +120,7 @@ public class Main {
         System.out.println("Если терять по 500 грамм в день, потребуется " + daysMax + " дней");
         System.out.println("В среднем потребуется " + averageDays + " дней");
 
-        // Задача 8
+        // Задача 8 "скорректировано"
         System.out.println("\nЗадача 8:");
         double mashaSalary = 67760.0;
         double denisSalary = 83690.0;
